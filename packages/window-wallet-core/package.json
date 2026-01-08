@@ -46,6 +46,6 @@
 	"dependencies": {
 		"@mysten/utils": "workspace:*",
 		"jose": "^6.0.12",
-		"valibot": "^0.36.0"
+		"valibot": "^1.2.0"
 	}
 }
